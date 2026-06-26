@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.DotSettings
+.vs/
+
+## Build artifacts
+*.nupkg
+*.log
+
+## macOS
+.DS_Store

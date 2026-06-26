@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>PenDragScroll</AssemblyName>
+    <RootNamespace>PenDragScroll</RootNamespace>
+    <Authors>stooovie</Authors>
+    <Description>OpenTabletDriver plugin that turns a pen button into drag-to-scroll on macOS.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenTabletDriver.Plugin" Version="0.6.6.2" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="metadata.json" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

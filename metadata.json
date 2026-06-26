@@ -1,0 +1,7 @@
+{
+  "Name": "Pen Drag Scroll",
+  "Description": "Turns a pen button into hold-to-scroll on macOS. While the button is held, pen movement is converted into scrolling.",
+  "Author": "stooovie (port from soestin/PenDragScrollPlugin)",
+  "PluginVersion": "1.0.0",
+  "SupportedDriverVersion": "0.6.6.2"
+}
